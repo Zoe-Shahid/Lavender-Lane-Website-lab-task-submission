@@ -2,7 +2,6 @@
 
 A two-page static website for a fictional flower boutique, built with HTML and CSS.
 
-**Live site:** https://yourusername.github.io/lavender-lane-website
 
 ## Pages
 - **Home** (`index.html`): featured flowers and shop introduction
